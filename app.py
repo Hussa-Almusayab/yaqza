@@ -249,3 +249,12 @@ def show_report():
 
 render_sidebar()
 {"intro": show_intro, "room": show_room, "report": show_report}[ss.stage]()
+
+st.divider()
+st.markdown(
+    "<div style='text-align: center !important; color: #94a3b8; font-size: 0.9rem; direction: rtl;'>"
+    "💡 لديك فكرة لسيناريو أمني جديد؟ "
+    "<a href='https://github.com' target='_blank' style='color: #38bdf8; text-decoration: none;'>اقترح غرفة هنا</a>"
+    "</div>",
+    unsafe_allow_html=True,
+)
